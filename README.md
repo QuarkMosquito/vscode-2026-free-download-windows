@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Visual Studio Code 1.151.1 logo" width="96"></p>
 <h1 align="center">Visual Studio Code 1.151.1</h1>
 <p align="center">Free code editor for Windows with IntelliSense, built-in Git, debugging, extensions and AI agent sessions</p>
-<p align="center"><b>Visual Studio Code 1.151.1 1.151.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Visual Studio Code 1.151.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
