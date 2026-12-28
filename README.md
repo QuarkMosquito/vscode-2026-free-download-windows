@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_vscode-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Visual Studio Code 1.151.1 is the current stable Windows build of Microsoft's editor. Version 1.151 shipped on 15 December 2026, and 1.151.1 followed on 19 December as a security update that addresses the issues listed in the 1.151 release notes. The 1.151 cycle was mostly about agent work that survives a device switch: GitHub environments are now generally available, so a development machine can be shared and an agent session picked up from another device or another Copilot surface, and Automations (Preview) keeps scheduled tasks running after every client disconnects. Custom agent handoffs (Experimental) move a planning session into implementation without opening a new chat.
@@ -25,7 +25,7 @@ The editor itself is the same one developers already know: IntelliSense completi
 ![Command Palette listing layout commands such as Customize Layout, Quick Input Position, Left and Right panel alignment, Zen Mode and Full Screen](screenshots/vscode-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_vscode-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -128,7 +128,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_vscode-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
