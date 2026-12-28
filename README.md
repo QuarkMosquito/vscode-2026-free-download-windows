@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Visual Studio Code 1.151.1 logo" width="96"></p>
 <h1 align="center">Visual Studio Code 1.151.1</h1>
 <p align="center">Free code editor for Windows with IntelliSense, built-in Git, debugging, extensions and AI agent sessions</p>
-<p align="center"><b>Visual Studio Code 1.151.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Visual Studio Code 1.151.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.151.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,33 +20,34 @@ The editor itself is the same one developers already know: IntelliSense completi
 
 ## Screenshots
 
-![Visual Studio Code window with a JavaScript project open, the file Explorer on the left, editor tabs across the top and the Extensions view on the right](screenshots/vscode_editor_window.png)
+![Visual Studio Code window with a JavaScript project open, the file Explorer on the left, editor tabs across the top and the Extensions view on the right](screenshots/vscode-2026-2.png)
 
-![Command Palette listing layout commands such as Customize Layout, Quick Input Position, Left and Right panel alignment, Zen Mode and Full Screen](screenshots/vscode_customize_layout.png)
+![Command Palette listing layout commands such as Customize Layout, Quick Input Position, Left and Right panel alignment, Zen Mode and Full Screen](screenshots/vscode-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **IntelliSense everywhere:** Smart completions, parameter hints, hover documentation and go-to-definition work out of the box for JavaScript, TypeScript, JSON, HTML, CSS and Markdown, and for Python, C/C++, C#, Java, Go, Rust, PHP and SQL through official extensions.
-
 - **Built-in Git and GitHub:** The Source Control view stages hunks, commits, switches branches and shows inline diffs without a separate client. 1.151 keeps GitHub environments generally available so a shared dev machine can be resumed from another device.
-
 - **Debugger in the editor:** Set breakpoints, step through code, inspect variables, watch expressions and evaluate in the debug console. Launch configurations cover Node.js, Python, C++, C# and more through debugger extensions.
-
 - **Integrated terminal and tasks:** A full terminal with tabs, profiles for PowerShell, cmd, Git Bash and WSL sits under the editor. Build tasks and launch configurations run from the same window, and Auto Run Tasks can start them on folder open.
-
 - **Extension Marketplace:** Tens of thousands of extensions add languages, linters, themes, notebooks, container and Kubernetes tooling, database clients and Jupyter support. Extensions install from the sidebar or from a .vsix file for offline machines.
-
 - **Markdown editor with Mermaid:** The 1.151 Markdown editor inserts tables, code blocks and Mermaid diagrams from the gutter, previews diagrams live, and can edit Mermaid flowcharts in place as an experimental feature.
-
 - **Agent sessions and Automations:** GitHub environments let an agent session continue on a different device or Copilot surface, Automations (Preview) schedule recurring tasks that keep running after clients disconnect, and custom agent handoffs (Experimental) move a session from planning to implementation.
-
 - **Remote development and workspaces:** Remote-SSH, Dev Containers, WSL and GitHub Codespaces attach the editor to code that lives on another machine or inside a container, so local settings and extensions follow the project.
 
-## How it works
+## What's new in 1.151.1
+
+- **IntelliSense everywhere**
+- **Built-in Git and GitHub**
+- **Debugger in the editor**
+- **Integrated terminal and tasks**
+
+## How to install
 
 1. Press the download button on this page and save the Windows installer for your architecture, x64 or ARM64, from the download page.
 2. Run the installer and accept the license. Choose whether to add the context menu entries, register the shell and add the PATH entry, then let the setup finish.
@@ -127,6 +130,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: vscode 2026 · vscode 2026 free download · vscode 2026 full version · vscode 2026 offline installer · vscode 2026 windows 11 · vscode 2026 windows 10 · vscode 2026 setup · vscode 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
