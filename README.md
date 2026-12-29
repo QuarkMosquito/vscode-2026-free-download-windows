@@ -30,7 +30,6 @@ The editor itself is the same one developers already know: IntelliSense completi
 
 ## Features
 
-
 - **IntelliSense everywhere:** Smart completions, parameter hints, hover documentation and go-to-definition work out of the box for JavaScript, TypeScript, JSON, HTML, CSS and Markdown, and for Python, C/C++, C#, Java, Go, Rust, PHP and SQL through official extensions.
 - **Built-in Git and GitHub:** The Source Control view stages hunks, commits, switches branches and shows inline diffs without a separate client. 1.151 keeps GitHub environments generally available so a shared dev machine can be resumed from another device.
 - **Debugger in the editor:** Set breakpoints, step through code, inspect variables, watch expressions and evaluate in the debug console. Launch configurations cover Node.js, Python, C++, C# and more through debugger extensions.
@@ -118,7 +117,6 @@ Use the download button on this page — it opens the Visual Studio Code 1.151.1
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -130,9 +128,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_vscode-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: vscode 2026 · vscode 2026 free download · vscode 2026 full version · vscode 2026 offline installer · vscode 2026 windows 11 · vscode 2026 windows 10 · vscode 2026 setup · vscode 2026 x64*
 
 ## Credits
 
