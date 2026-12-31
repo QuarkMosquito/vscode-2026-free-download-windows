@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="Visual Studio Code 1.151.1 logo" width="96"></p>
-<h1 align="center">Visual Studio Code 1.151.1</h1>
+<h1 align="center">Visual Studio Code 1.151.1 for Windows 10 and 11 — Installer, extensions and offline setup</h1>
 <p align="center">Free code editor for Windows with IntelliSense, built-in Git, debugging, extensions and AI agent sessions</p>
 <p align="center"><b>Visual Studio Code 1.151.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://code.visualstudio.com/download">code.visualstudio.com/download</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_vscode-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -48,7 +50,7 @@ The editor itself is the same one developers already know: IntelliSense completi
 
 ## How to install
 
-1. Press the download button on this page and save the Windows installer for your architecture, x64 or ARM64, from the download page.
+1. Open the official download page and save the Windows installer for your architecture, x64 or ARM64, from the download page.
 2. Run the installer and accept the license. Choose whether to add the context menu entries, register the shell and add the PATH entry, then let the setup finish.
 3. Launch Visual Studio Code and open a folder with File -> Open Folder, or clone a repository from the Source Control view.
 4. Install language extensions from the Extensions view (Ctrl+Shift+X), and pick a theme with Ctrl+K Ctrl+T. Settings sync can carry profiles between machines.
@@ -113,7 +115,21 @@ Yes. The editor and bundled features run without a connection. Extensions instal
 <details>
 <summary>Where can I download Visual Studio Code 1.151.1 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the Visual Studio Code 1.151.1 1.151.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: vscode 2026 free download, vscode 2026 download for Windows.
+The official code.visualstudio.com download page offers the 1.151.1 user installer, system installer and ZIP archive for x64 and Arm64 Windows. Get it from there and verify the installer name before running it. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Should I use the User Installer or the System Installer?</summary>
+
+The User Installer installs per account with no admin prompt and is the default. Use the System Installer for all users or when tools need a machine-wide PATH; you can switch later by uninstalling and picking the other one.
+
+</details>
+
+<details>
+<summary>Can I use VS Code completely offline?</summary>
+
+Yes for editing. Extensions come from the Marketplace; on an offline machine download the VSIX files elsewhere and install via Extensions → ... → Install from VSIX.
 
 </details>
 
